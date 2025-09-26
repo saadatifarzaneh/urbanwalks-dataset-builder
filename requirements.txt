@@ -1,0 +1,5 @@
+gradio
+yt-dlp
+pytube
+youtube-search-python
+google-api-python-client
